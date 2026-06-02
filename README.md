@@ -30,6 +30,14 @@ The Arduino code simulates real-time health monitoring using random values for h
 ### Code Execution Output
 ![Code Output](code_output.png)
 
+## Hardware Output
+
+### SMS Alert System
+![SMS Alert](sms_alert.jpg)
+
+### Emergency Call Trigger
+![Call Alert](call_alert.jpg)
+
 ## Key Features
 - Real-time health monitoring simulation
 - Soldier safety alert system concept
